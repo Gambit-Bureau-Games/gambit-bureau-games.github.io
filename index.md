@@ -11,3 +11,4 @@ Independent game studio, France.
 
 - Contact: gambitbureaugames@gmail.com
 - [Privacy Policy / Politique de confidentialité](privacy/)
+- [Terms of Service / Conditions d'utilisation](terms/)
